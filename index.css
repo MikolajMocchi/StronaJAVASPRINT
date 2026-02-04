@@ -1,0 +1,31 @@
+body{
+    display: flex;
+    flex-direction: column;
+    min-width: 100vh
+}
+.main{
+    display: flex;
+    background-color: bisque;
+    flex-direction: column;
+}
+.mainUP{
+    display: flex;
+    width: 2000px;
+
+}
+.napisL{
+display: flex;
+background-color: green;
+width: 300px;
+height: 300px;
+font-size: 130px;
+justify-content: center;
+align-items: center;
+}
+.napisP{
+display: flex;
+background-color: aqua;
+font-size: 40%;
+width: 70%;
+height: 300px;
+}
